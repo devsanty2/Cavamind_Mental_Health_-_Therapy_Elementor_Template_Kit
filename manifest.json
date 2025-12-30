@@ -1,0 +1,1099 @@
+{
+    "manifest_version": "1.0.23",
+    "title": "Cavamind - Mental Health & Therapy Elementor Template Kit",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.png",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/templates.sparklethings.com",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Metform Newsletter",
+            "screenshot": "screenshots\/metform-newsletter.png",
+            "source": "templates\/metform-newsletter.json",
+            "preview_url": "https:\/\/templates.sparklethings.com\/cavamind\/template-kit\/metform-newsletter\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-contact",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Footer",
+            "screenshot": "screenshots\/footer.png",
+            "source": "templates\/footer.json",
+            "preview_url": "https:\/\/templates.sparklethings.com\/cavamind\/template-kit\/footer\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Metform Contact",
+            "screenshot": "screenshots\/metform-contact.png",
+            "source": "templates\/metform-contact.json",
+            "preview_url": "https:\/\/templates.sparklethings.com\/cavamind\/template-kit\/metform-contact\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-contact",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact",
+            "screenshot": "screenshots\/contact.png",
+            "source": "templates\/contact.json",
+            "preview_url": "https:\/\/templates.sparklethings.com\/cavamind\/template-kit\/contact\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.png",
+            "source": "templates\/header.json",
+            "preview_url": "https:\/\/templates.sparklethings.com\/cavamind\/template-kit\/header\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Single Post",
+            "screenshot": "screenshots\/single-post.png",
+            "source": "templates\/single-post.json",
+            "preview_url": "https:\/\/templates.sparklethings.com\/cavamind\/template-kit\/single-post\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Blog Post",
+            "screenshot": "screenshots\/blog-post.png",
+            "source": "templates\/blog-post.json",
+            "preview_url": "https:\/\/templates.sparklethings.com\/cavamind\/template-kit\/blog-post\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "archive-blog",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "404 Error",
+            "screenshot": "screenshots\/404-error.png",
+            "source": "templates\/404-error.json",
+            "preview_url": "https:\/\/templates.sparklethings.com\/cavamind\/template-kit\/404-error\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-404",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "FAQ",
+            "screenshot": "screenshots\/faq.png",
+            "source": "templates\/faq.json",
+            "preview_url": "https:\/\/templates.sparklethings.com\/cavamind\/template-kit\/faq\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Team",
+            "screenshot": "screenshots\/team.png",
+            "source": "templates\/team.json",
+            "preview_url": "https:\/\/templates.sparklethings.com\/cavamind\/template-kit\/team\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Pricing",
+            "screenshot": "screenshots\/pricing.png",
+            "source": "templates\/pricing.json",
+            "preview_url": "https:\/\/templates.sparklethings.com\/cavamind\/template-kit\/pricing\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Services",
+            "screenshot": "screenshots\/services.png",
+            "source": "templates\/services.json",
+            "preview_url": "https:\/\/templates.sparklethings.com\/cavamind\/template-kit\/services\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About Us",
+            "screenshot": "screenshots\/about-us.png",
+            "source": "templates\/about-us.json",
+            "preview_url": "https:\/\/templates.sparklethings.com\/cavamind\/template-kit\/about-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home",
+            "screenshot": "screenshots\/home.png",
+            "source": "templates\/home.json",
+            "preview_url": "https:\/\/templates.sparklethings.com\/cavamind\/template-kit\/home\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "Elementor",
+            "version": "3.25.10",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "ElementsKit Lite",
+            "version": "3.3.2",
+            "file": "elementskit-lite\/elementskit-lite.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Gum Elementor Addon",
+            "version": "1.3.9",
+            "file": "gum-elementor-addon\/gum-elementor-addon.php",
+            "author": "TemeGUM"
+        },
+        {
+            "name": "MetForm",
+            "version": "3.9.1",
+            "file": "metform\/metform.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Ultimate Addons for Elementor - Lite",
+            "version": "2.0.3",
+            "file": "header-footer-elementor\/header-footer-elementor.php",
+            "author": "Brainstorm Force"
+        }
+    ],
+    "images": [
+        {
+            "filename": "Group-169.png",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/Group-169.png",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 10410,
+            "dimensions": [
+                548,
+                126
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/basicons-solid-logo-marks-icons-FXSJZJZ"
+        },
+        {
+            "filename": "images-LXKSH9D.jpg",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/images-LXKSH9D-800x532.jpg",
+            "templates": [
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                },
+                {
+                    "source": "templates\/single-post.json",
+                    "name": "Single Post"
+                },
+                {
+                    "source": "templates\/blog-post.json",
+                    "name": "Blog Post"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 121776,
+            "dimensions": [
+                860,
+                572
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-LXKSH9D"
+        },
+        {
+            "filename": "Group-169-1.png",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/Group-169-1-800x157.png",
+            "templates": [
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                }
+            ],
+            "filesize": 35298,
+            "dimensions": [
+                1988,
+                390
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/basicons-solid-logo-marks-icons-FXSJZJZ"
+        },
+        {
+            "filename": "images-6GC79QR.jpg",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/12\/images-6GC79QR-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/404-error.json",
+                    "name": "404 Error"
+                }
+            ],
+            "filesize": 98430,
+            "dimensions": [
+                906,
+                604
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-6GC79QR"
+        },
+        {
+            "filename": "images-5NZ6VDC.jpg",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/images-5NZ6VDC-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 147995,
+            "dimensions": [
+                2958,
+                1972
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-5NZ6VDC"
+        },
+        {
+            "filename": "images-DMGX85A.jpg",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/images-DMGX85A.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 118366,
+            "dimensions": [
+                552,
+                828
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-DMGX85A"
+        },
+        {
+            "filename": "images-PBLYWVE.jpg",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/images-PBLYWVE.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 189184,
+            "dimensions": [
+                691,
+                1036
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-PBLYWVE"
+        },
+        {
+            "filename": "images-DJSPLYS.jpg",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/images-DJSPLYS.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 104215,
+            "dimensions": [
+                503,
+                755
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-DJSPLYS"
+        },
+        {
+            "filename": "images-P9JKWU8.jpg",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/images-P9JKWU8.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 85812,
+            "dimensions": [
+                549,
+                823
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-P9JKWU8"
+        },
+        {
+            "filename": "images-J8KM8L3.jpg",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/images-J8KM8L3.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 90010,
+            "dimensions": [
+                543,
+                814
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-J8KM8L3"
+        },
+        {
+            "filename": "images-HFVBPNC.jpg",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/images-HFVBPNC.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 121697,
+            "dimensions": [
+                615,
+                924
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-HFVBPNC"
+        },
+        {
+            "filename": "images-4LZT34R.jpg",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/images-4LZT34R.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 70729,
+            "dimensions": [
+                438,
+                653
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-4LZT34R"
+        },
+        {
+            "filename": "images-6N5UQWL.jpg",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/images-6N5UQWL.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 179297,
+            "dimensions": [
+                628,
+                941
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-6N5UQWL"
+        },
+        {
+            "filename": "images-PBTEX5P.jpg",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/images-PBTEX5P-800x593.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 196682,
+            "dimensions": [
+                942,
+                698
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-PBTEX5P"
+        },
+        {
+            "filename": "images-CDD83W4.jpg",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/images-CDD83W4-800x421.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 112163,
+            "dimensions": [
+                840,
+                442
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-CDD83W4"
+        },
+        {
+            "filename": "images-QLNRXE2.jpg",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/images-QLNRXE2-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 186063,
+            "dimensions": [
+                864,
+                576
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-QLNRXE2"
+        },
+        {
+            "filename": "image-96W5KYA.jpg",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/image-96W5KYA-800x450.jpg",
+            "templates": [
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 88362,
+            "dimensions": [
+                1806,
+                1015
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-96W5KYA"
+        },
+        {
+            "filename": "image-YNPWERG.jpg",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/image-YNPWERG.jpg",
+            "templates": [
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 73749,
+            "dimensions": [
+                553,
+                553
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-YNPWERG"
+        },
+        {
+            "filename": "image-BJ3AMDS.jpg",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/image-BJ3AMDS.jpg",
+            "templates": [
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 66910,
+            "dimensions": [
+                320,
+                320
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-BJ3AMDS"
+        },
+        {
+            "filename": "image-LXPGBH3.jpg",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/image-LXPGBH3.jpg",
+            "templates": [
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 78709,
+            "dimensions": [
+                533,
+                533
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-LXPGBH3"
+        },
+        {
+            "filename": "image-L4C34GH.jpg",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/image-L4C34GH.jpg",
+            "templates": [
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 177982,
+            "dimensions": [
+                785,
+                785
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-L4C34GH"
+        },
+        {
+            "filename": "image-4PNLNCB.jpg",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/image-4PNLNCB-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 167369,
+            "dimensions": [
+                848,
+                848
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-4PNLNCB"
+        },
+        {
+            "filename": "image-2GSJ642.jpg",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/image-2GSJ642-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 138765,
+            "dimensions": [
+                821,
+                821
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-2GSJ642"
+        },
+        {
+            "filename": "Therapy_Session.png",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/Therapy_Session.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 11173,
+            "dimensions": [
+                370,
+                370
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/mental-health-icons-BFDGQF8"
+        },
+        {
+            "filename": "images-7QB5TU3.jpg",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/images-7QB5TU3-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 179102,
+            "dimensions": [
+                902,
+                601
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-7QB5TU3"
+        },
+        {
+            "filename": "Self_Reflection.png",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/Self_Reflection.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 8661,
+            "dimensions": [
+                370,
+                370
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/mental-health-icons-BFDGQF8"
+        },
+        {
+            "filename": "images-NH2V72U.jpg",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/images-NH2V72U-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 167637,
+            "dimensions": [
+                956,
+                637
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-NH2V72U"
+        },
+        {
+            "filename": "Support_Group.png",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/Support_Group.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 8808,
+            "dimensions": [
+                370,
+                370
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/mental-health-icons-BFDGQF8"
+        },
+        {
+            "filename": "images-X5TQAAR.jpg",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/images-X5TQAAR-800x532.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 153279,
+            "dimensions": [
+                860,
+                572
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-X5TQAAR"
+        },
+        {
+            "filename": "Wellness_Journal.png",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/Wellness_Journal.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 9806,
+            "dimensions": [
+                370,
+                370
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/mental-health-icons-BFDGQF8"
+        },
+        {
+            "filename": "images-2VCCFNN.jpg",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/images-2VCCFNN-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 181317,
+            "dimensions": [
+                973,
+                649
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-2VCCFNN"
+        },
+        {
+            "filename": "images-FFNXFC2.jpg",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/images-FFNXFC2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 176694,
+            "dimensions": [
+                640,
+                958
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-FFNXFC2"
+        },
+        {
+            "filename": "images-5J7TVB6.jpg",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/images-5J7TVB6-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 155966,
+            "dimensions": [
+                960,
+                639
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-5J7TVB6"
+        },
+        {
+            "filename": "images-DKEC82L.jpg",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/images-DKEC82L-800x526.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 119732,
+            "dimensions": [
+                974,
+                641
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-DKEC82L"
+        },
+        {
+            "filename": "image-NDJVSMM.jpg",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/image-NDJVSMM-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 208834,
+            "dimensions": [
+                2800,
+                1867
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-NDJVSMM"
+        },
+        {
+            "filename": "Elena-1.png",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/Elena-1-800x260.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 22197,
+            "dimensions": [
+                1114,
+                362
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "Group-136-1-1.png",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/Group-136-1-1-800x282.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 34604,
+            "dimensions": [
+                1902,
+                670
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "Group-128-1.png",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/Group-128-1-800x231.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 49800,
+            "dimensions": [
+                2143,
+                620
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "Group-125-2-3.png",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/Group-125-2-3.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 3841,
+            "dimensions": [
+                200,
+                54
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "Group-98-1.png",
+            "thumbnail_url": "https:\/\/templates.sparklethings.com\/cavamind\/wp-content\/uploads\/sites\/30\/2024\/11\/Group-98-1-800x203.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 53470,
+            "dimensions": [
+                2988,
+                758
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        }
+    ]
+}
